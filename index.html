@@ -47,6 +47,7 @@
   .badge.pickle{background:#eef2ff;color:#3730a3}
   .badge.muse{background:#f0fdf4;color:#166534}
   .badge.claude{background:#fff7ed;color:#9a3412}
+  .badge.chatgpt{background:#f3e8ff;color:#6b21a8}
   .badge.combo{background:#fdf2f8;color:#9d174d}
   .card h3{font-size:17px;line-height:1.45}
   .card p{font-size:14px;color:var(--muted);margin-top:8px}
@@ -134,9 +135,10 @@ const CATEGORIES = [
   { key: 'pickle', label: '피클(Pickle)' },
   { key: 'muse', label: 'Meta Muse' },
   { key: 'claude', label: '클로드(Claude)' },
+  { key: 'chatgpt', label: '챗GPT·범용AI' },
   { key: 'combo', label: '자동화 조합' },
 ];
-const BADGE_LABEL = { pickle:'피클', muse:'Meta Muse', claude:'클로드', combo:'자동화 조합' };
+const BADGE_LABEL = { pickle:'피클', muse:'Meta Muse', claude:'클로드', chatgpt:'챗GPT·범용AI', combo:'자동화 조합' };
 
 let recipes = [];
 let activeCategory = 'all';
